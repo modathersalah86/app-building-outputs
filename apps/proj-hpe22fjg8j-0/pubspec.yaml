@@ -1,0 +1,22 @@
+name: gametopup_sudan
+description: متجر شحن ألعاب فري فاير وببجي موبايل في السودان مع لوحة تحكم كاملة.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  image: ^4.13.1
+
+flutter:
+  uses-material-design: true
